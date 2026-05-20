@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+build
+dist
+
+# Keep environment variables out of version control.
+.env
+.env*.local
+
+# Prisma generated client is created during install/build.
+/src/generated/prisma
+
+# OS/editor noise.
+.DS_Store
+*.log
